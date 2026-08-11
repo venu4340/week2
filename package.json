@@ -2,7 +2,7 @@
   "name": "react1",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://venu4340.github.io/react1",
+  "homepage": "https://venu4340.github.io/week2/",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
